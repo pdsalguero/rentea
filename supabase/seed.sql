@@ -1,0 +1,6 @@
+-- Rentea — seed para desarrollo local
+-- Asume que existe un usuario en auth.users (creado vía signup).
+-- Reemplazá el UUID por el id real de un auth.users.
+-- Ejemplo:
+-- insert into properties (owner_id, alias, street, number, city, province)
+-- values ('<uuid>', 'Depto Palermo', 'Honduras', '4500', 'CABA', 'CABA');
